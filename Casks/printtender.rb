@@ -1,6 +1,6 @@
 cask "printtender" do
-  version "1.6.0"
-  sha256 "a6d1992faf9736bf3b494ae35744d35497d24083e0ef4b47bb6e657e30a910b1"
+  version "1.7.0"
+  sha256 "cfcb2bea905f3572c457f0202b5bd13965e26c48765554a32533665c2a0fb85c"
 
   url "https://github.com/frankt2012/PrintTender/releases/download/v#{version}/PrintTender-#{version}.dmg"
   name "PrintTender"
